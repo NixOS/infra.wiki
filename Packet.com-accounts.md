@@ -1,7 +1,7 @@
 The NixOS org has two accounts on Packet.com:
 
 
-# NixOS Sponsored Builds (86d5d066-b891-4608-af55-a481aa2c0094)
+# NixOS Sponsored Builds (`86d5d066-b891-4608-af55-a481aa2c0094`)
 
 ## Billing & Charges
 Totally comped, but only spawn spot servers. If we need permanent infrastructure, we need to reach out first. Talk to Graham. Any existing permanent servers are okay.
@@ -10,7 +10,7 @@ Totally comped, but only spawn spot servers. If we need permanent infrastructure
 
 Only "hardware team" people should have access to this project: adding other users can accidentally get their SSH keys added to the servers' root accounts.
  
-# NixOps Test Network (bd153876-002b-4dd4-bf22-4b581069a3ea)
+# NixOps Test Network (`bd153876-002b-4dd4-bf22-4b581069a3ea`)
 
 ## Billing and Charges
 
