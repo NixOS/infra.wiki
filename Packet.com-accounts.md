@@ -9,6 +9,8 @@ Totally comped, but only spawn spot servers. If we need permanent infrastructure
 ## Access
 
 Only "hardware team" people should have access to this project: adding other users can accidentally get their SSH keys added to the servers' root accounts.
+
+Users with access must use 2FA.
  
 # NixOps Test Network (`bd153876-002b-4dd4-bf22-4b581069a3ea`)
 
