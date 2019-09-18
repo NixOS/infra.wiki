@@ -22,4 +22,4 @@ Graham is the billing contact.
 
 ## Access
 
-If a community member needs a big build machine, it is okay to create a spot machine here for that user.
+If a community member needs a big build machine, it is okay to create a spot machine here for that user. Prefer creating a server and adding their SSH key by hand over adding a community member to the org.
