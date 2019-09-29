@@ -4,7 +4,7 @@ All of the hydra builders on Packet are stateless, netbooted machines.
 
 # How they're updated
 
-The builders are regenerated every day at 00:00UTC at https://buildkite.com/grahamc/packet-nix-builder
+The builders are regenerated every day at 00:00UTC at https://buildkite.com/grahamc/packet-nix-builder. The builders will also be regenerated and rebooted after a push to the `master` branch.
 
 The source for the builders lives at https://github.com/grahamc/packet-nix-builder. The build uses the current stable version of NixOS.
 
