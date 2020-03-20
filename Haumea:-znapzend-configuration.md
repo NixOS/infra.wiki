@@ -34,6 +34,22 @@ It is possible this is also required, but let's try without it for now (2020-03-
 target# zfs allow -c create,mount,receive,userprop mass/nixos-org/haumea
 ```
 
+Also look up the public ed25519 key on the server:
+
+```
+target# cat /etc/ssh/ssh_host_ed25519_key.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKKUSblYu3vgZOY4hsezAx8pwwsgVyDsnZLT9M0zZsgZ root@nixos
+```
+
+### In Haumea's Configuration
+
+Add the host key:
+
+```
+```
+
+Add a host key entry
+
 Then edit Haumea's expression and add your server to [Haumea's list of targets](https://github.com/NixOS/nixos-org-configurations/blob/700188720ee42537232aefcb0835e16ee5327c00/delft/haumea.nix#L171-L175):
 
 ```nix
