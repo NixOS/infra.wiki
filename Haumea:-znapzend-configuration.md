@@ -70,6 +70,8 @@ Then edit Haumea's expression and add your server to [Haumea's list of targets](
         destinations.your-servers-name = {
           plan = "1hour=>5min,4day=>1hour,1week=>1day,1year=>1week,10year=>1month";
           host = "nixosfoundationbackups@your-servers-address";
+          # Note: the `/safe` suffix is intentionally not created automatically. Do not omit the `/safe`
+          # suffix when adding a server, in case we need to sync more top level datasets in the future.
           dataset = "mass/nixos-org/haumea/safe";
         };
       };
