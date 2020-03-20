@@ -47,7 +47,7 @@ Add the host key:
 
 ```nix
 {
-  services.openssh = {
+  services.ssh = {
     knownHosts = {
       rob-backup-server = {
         hostNames = [ "targetserver" ];
