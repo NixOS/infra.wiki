@@ -45,7 +45,17 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKKUSblYu3vgZOY4hsezAx8pwwsgVyDsnZLT9M0zZsgZ
 
 Add the host key:
 
-```
+```nix
+{
+  services.openssh = {
+    knownHosts = {
+      rob-backup-server = {
+        hostNames = [ "targetserver" ];
+        publicKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKKUSblYu3vgZOY4hsezAx8pwwsgVyDsnZLT9M0zZsgZ";
+      };
+    };
+  };
+}
 ```
 
 Add a host key entry
