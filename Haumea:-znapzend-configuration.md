@@ -44,7 +44,7 @@ Then edit Haumea's expression and add your server to [Haumea's list of targets](
         destinations.your-servers-name = {
           plan = "1hour=>5min,4day=>1hour,1week=>1day,1year=>1week,10year=>1month";
           host = "nixosfoundationbackups@your-servers-address";
-          dataset = "rpool/backups/nixos.org/haumea/safe";
+          dataset = "mass/nixos-org/haumea/safe";
         };
       };
     };
