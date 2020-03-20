@@ -58,8 +58,6 @@ Add the host key:
 }
 ```
 
-Add a host key entry
-
 Then edit Haumea's expression and add your server to [Haumea's list of targets](https://github.com/NixOS/nixos-org-configurations/blob/700188720ee42537232aefcb0835e16ee5327c00/delft/haumea.nix#L171-L175):
 
 ```nix
