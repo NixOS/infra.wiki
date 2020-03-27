@@ -28,11 +28,6 @@ target# zfs set canmount=off mass/nixos-org/haumea
 target# zfs allow -u nixosfoundationbackups create,mount,receive,userprop mass/nixos-org/haumea
 ```
 
-It is possible this is also required, but let's try without it for now (2020-03-20 - delete if this comment is still here in 1 month, since we clearly didn't need it), and only run it if we must:
-
-```
-target# zfs allow -c create,mount,receive,userprop mass/nixos-org/haumea
-```
 
 Also look up the public ed25519 key on the server:
 
