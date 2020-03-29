@@ -25,7 +25,7 @@ Then create the dataset:
 ```
 target# zfs create mass/nixos-org/haumea
 target# zfs set canmount=off mass/nixos-org/haumea
-target# zfs allow -u nixosfoundationbackups create,mount,receive,userprop mass/nixos-org/haumea
+target# zfs allow -u nixosfoundationbackups create,destroy,mount,receive,userprop mass/nixos-org/haumea
 ```
 
 
