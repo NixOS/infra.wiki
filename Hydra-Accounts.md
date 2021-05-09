@@ -75,7 +75,7 @@ roles are in an increasing order of sensitivity:
 #### Contributor Types and their Roles
 
  * A regular contributor who is still new may receive `restart-jobs`.
- * A well-known, regular contributor may receive `restart-jobs` and
+ * A well-known, regular contributor or package set maintainer may receive `restart-jobs` and
    `cancel-build`.
  * A release manager may receive `restart-jobs`, `cancel-build`,
    and `bump-to-front`.
