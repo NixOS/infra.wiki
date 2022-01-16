@@ -3,7 +3,7 @@ Assuming your local machine is on the wireguard network...
 On haumea, run:
 
 ```
-socat -u SYSTEM:'journalctl --output=short-iso -u postgresql | zstd -9 | pv' TCP4-LISTEN:10050,so-bindtodevice=wg0,reuseaddr
+socat -u SYSTEM:'journalctl --output=short-iso -u postgresql | pv --cursor --name "Pre-compression" | zstd -9 | pv --cursor --name "Post-compression"' TCP4-LISTEN:10050,so-bindtodevice=wg0,reuseaddr
 ```
 
 On your local machine, run:
