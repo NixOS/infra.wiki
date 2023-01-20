@@ -66,7 +66,7 @@ roles are in an increasing order of sensitivity:
    build a failed job again.
  * **`cancel-build`** _(low risk)_ - The user can cancel a queued or
    running job.
- * **`bump-to-front`** _medium risk_ - The user can increase the
+ * **`bump-to-front`** _(medium risk)_ - The user can increase the
    priority of a job or jobs using "Bump to Front".
  * **`create-projects`** _(high risk)_ - The user can create new
    projects and jobsets.
