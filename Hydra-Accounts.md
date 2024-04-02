@@ -11,7 +11,7 @@ disable the extension while logging in. You can re-enable it after.
 2. Then click Sign in with Google
 
 Your account is now created. If you need additional roles, ask in
-`#nixos-dev` or open a ticket on this repository. See [Deciding on
+`#infra:nixos.org` or open a ticket on this repository. See [Deciding on
 Roles](#deciding-on-roles).
 
 ## Creating a "local" Hydra Account without Google
