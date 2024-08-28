@@ -66,6 +66,7 @@ roles are in an increasing order of sensitivity:
    build a failed job again.
  * **`cancel-build`** _(low risk)_ - The user can cancel a queued or
    running job.
+ * **`eval-jobset`** _(low risk)_ - The user can trigger an evaluation for a jobset
  * **`bump-to-front`** _(medium risk)_ - The user can increase the
    priority of a job or jobs using "Bump to Front".
  * **`create-projects`** _(high risk)_ - The user can create new
@@ -75,12 +76,8 @@ roles are in an increasing order of sensitivity:
 #### Contributor Types and their Roles
 
  * A regular contributor who is still new may receive `restart-jobs`.
- * A well-known, regular contributor or package set maintainer may receive `restart-jobs` and
-   `cancel-build`.
- * A release manager may receive `restart-jobs`, `cancel-build`,
-   and `bump-to-front`.
- * A well-known member of the NixOS security team may receive
-   `restart-jobs`, `cancel-build`, and `bump-to-front`.
- * A long-term contributor who is well known by the Infrastructure
-   team might receive `create-projects`.
+ * A well-known, regular contributor or package set maintainer may receive `restart-jobs`, `cancel-build` and `eval-jobset`.
+ * A release manager may receive `restart-jobs`, `cancel-build`, and `bump-to-front`.
+ * A well-known member of the NixOS security team may receive `restart-jobs`, `cancel-build`, and `bump-to-front`.
+ * A long-term contributor who is well known by the Infrastructure team might receive `create-projects`.
  * Only members of the NixOS Infrastructure Team may receive `admin`.
