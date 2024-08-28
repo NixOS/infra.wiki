@@ -53,7 +53,7 @@ accomplish their task. Sometimes, users will have their roles revoked
 after their access is no longer needed.
 
 A full list of roles are in the Hydra source code at:
-https://github.com/NixOS/hydra/blob/e89ea733d0539f40949cfb0bcb9e51d58e9b1c14/src/root/user.tt#L81-L85
+https://github.com/NixOS/hydra/blob/2d79b0a4da9e2a8ff97c1173aa56fe92e1f4629b/src/root/user.tt#L89-L94
 **Note:** You may need to view a more recent revision of the
 repository, looking for a similar bit of code.
 
