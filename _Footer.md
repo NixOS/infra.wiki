@@ -1,0 +1,1 @@
+[![CI](https://github.com/NixOS/infra/actions/workflows/ci.yml/badge.svg)](https://github.com/NixOS/infra/actions/workflows/ci.yml)
